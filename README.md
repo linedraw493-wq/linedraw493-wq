@@ -68,7 +68,6 @@ Where needed, I installed local AI models and assembled the servers for them.
 | Sales agent | sales support for a company team |
 | Finance and decision agent | personal money, business and decision support |
 | Work orchestrator | task planning and reporting for a system administrator |
-| Bloggers registry | React + FastAPI + PostgreSQL, Telegram bot, phone verification |
 | Billing desktop app | documents from templates, Excel export, single-file Windows build |
 
 ## Stack
